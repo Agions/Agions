@@ -159,13 +159,11 @@
         font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif"
         font-size="9" font-weight="700" letter-spacing="2" fill="#58A6FF">DESKTOP &amp; VIDEO AI ARCHITECT</text>
 
-  <!-- Location & Bio -->
+  <!-- Bio -->
   <text x="114" y="132"
         font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif"
         font-size="11.5" fill="#8B949E">
-    <tspan fill="#38BDF8">📍 Hangzhou</tspan>
-    <tspan dx="8" fill="#30363D">|</tspan>
-    <tspan dx="8" fill="#00F5D4">Tauri 2</tspan>
+    <tspan fill="#00F5D4">Tauri 2</tspan>
     <tspan dx="4" fill="#30363D">·</tspan>
     <tspan dx="4" fill="#E8A838">Rust</tspan>
     <tspan dx="4" fill="#30363D">·</tspan>

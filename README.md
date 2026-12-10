@@ -10,7 +10,6 @@
 <p align="center">
   <a href="https://github.com/Agions"><img src="https://img.shields.io/badge/GitHub-@Agions-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="mailto:agions.qq@gmail.com"><img src="https://img.shields.io/badge/Email-agions.qq@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://img.shields.io/badge/Location-Hangzhou%2C%20China-38BDF8?style=flat-square" alt="Location"/>
   <img src="https://img.shields.io/badge/Focus-Desktop%20%C2%B7%20Multi--Agent%20%C2%B7%20FFmpeg-8B5CF6?style=flat-square" alt="Focus"/>
 </p>
 <!-- end:banner -->
