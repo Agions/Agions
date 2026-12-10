@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" role="img" aria-label="Agions — Full-Stack Developer &amp; Audio-Video AI Architect">
   <title>Agions Profile Banner</title>
-  <desc>Professional developer profile banner for GitHub featuring Dramaxis, Kineo, and VidGlyph AI video toolchains</desc>
+  <desc>Professional developer profile banner for GitHub featuring soli-lume, luemi, and VidGlyph AI video toolchains</desc>
   <defs>
     <!-- Background Gradient -->
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -165,11 +165,13 @@
         font-size="11.5" fill="#8B949E">
     <tspan fill="#38BDF8">📍 Hangzhou</tspan>
     <tspan dx="8" fill="#30363D">|</tspan>
-    <tspan dx="8" fill="#00F5D4">Tauri 2.0</tspan>
+    <tspan dx="8" fill="#00F5D4">Tauri 2</tspan>
     <tspan dx="4" fill="#30363D">·</tspan>
     <tspan dx="4" fill="#E8A838">Rust</tspan>
     <tspan dx="4" fill="#30363D">·</tspan>
-    <tspan dx="4" fill="#BF5AF2">Multi-Agent</tspan>
+    <tspan dx="4" fill="#00ADD8">Go</tspan>
+    <tspan dx="4" fill="#30363D">·</tspan>
+    <tspan dx="4" fill="#54C5F8">Flutter</tspan>
   </text>
 
   <text x="114" y="152"
@@ -182,15 +184,15 @@
   <rect x="432" y="24" width="1" height="148" rx="0.5" fill="#1C2433"/>
 
   <!-- ================= RIGHT FLAGSHIP SHOWCASE ================= -->
-  <!-- Card 1: Dramaxis (Gold / Amber) -->
+  <!-- Card 1: soli-lume (Gold / Amber) -->
   <g transform="translate(450, 26)">
     <rect width="418" height="42" rx="8" fill="#101522" stroke="#252f44" stroke-width="0.9"/>
     <!-- Glow border highlight -->
     <rect x="0" y="0" width="3" height="42" rx="1.5" fill="#F5C842"/>
     <rect x="14" y="11" width="20" height="20" rx="5" fill="#F5C842" opacity="0.16"/>
     <text x="24" y="25" text-anchor="middle" font-size="12">🎬</text>
-    <text x="44" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="13" font-weight="700" fill="#F5C842">Dramaxis</text>
-    <text x="110" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="11" fill="#8B949E">剧枢 · 电影级解说创作平台</text>
+    <text x="44" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="13" font-weight="700" fill="#F5C842">soli-lume</text>
+    <text x="114" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="11" fill="#8B949E">剧枢 · 电影级解说创作平台</text>
     <text x="44" y="35" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="9" fill="#5A6578">6 大智能体编导群 · 5 轨毫秒级剪辑 · 剪映互通</text>
     <!-- Badge -->
     <rect x="330" y="12" width="76" height="18" rx="4" fill="#1C2433" stroke="#F5C842" stroke-width="0.6"/>
@@ -200,16 +202,16 @@
     <text x="350" y="24" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="8.5" font-weight="600" fill="#F5C842">#1 Flagship</text>
   </g>
 
-  <!-- Card 2: Kineo (Cyan / Teal) -->
+  <!-- Card 2: luemi (Cyan / Teal) -->
   <g transform="translate(450, 77)">
     <rect width="418" height="42" rx="8" fill="#101522" stroke="#252f44" stroke-width="0.9"/>
     <!-- Glow border highlight -->
     <rect x="0" y="0" width="3" height="42" rx="1.5" fill="#00F5D4"/>
     <rect x="14" y="11" width="20" height="20" rx="5" fill="#00F5D4" opacity="0.16"/>
     <text x="24" y="25" text-anchor="middle" font-size="12">🎨</text>
-    <text x="44" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="13" font-weight="700" fill="#00F5D4">Kineo</text>
-    <text x="88" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="11" fill="#8B949E">Kineo AI · 端到端多智能体漫剧</text>
-    <text x="44" y="35" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="9" fill="#5A6578">小说一键生成 4K 漫剧 · Hub-and-Spoke 智能体集群</text>
+    <text x="44" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="13" font-weight="700" fill="#00F5D4">luemi</text>
+    <text x="88" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="11" fill="#8B949E">映微 · AI 动态漫剧创作工作台</text>
+    <text x="44" y="35" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="9" fill="#5A6578">三层解耦工作流 · 剧组顺序流水线 · 4K 漫剧成片</text>
     <!-- Badge -->
     <rect x="330" y="12" width="76" height="18" rx="4" fill="#1C2433" stroke="#00F5D4" stroke-width="0.6"/>
     <circle cx="340" cy="21" r="2.5" fill="#00F5D4">
@@ -227,7 +229,7 @@
     <text x="24" y="25" text-anchor="middle" font-size="12">🔍</text>
     <text x="44" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="13" font-weight="700" fill="#C084FC">VidGlyph</text>
     <text x="108" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="11" fill="#8B949E">字映 · 视频硬字幕光学精编</text>
-    <text x="44" y="35" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="9" fill="#5A6578">本地优先 · 高性能硬字幕提取 · 多语言 OCR · 多轨工坊</text>
+    <text x="44" y="35" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="9" fill="#5A6578">Go 原生流式解码 · Wails v3 · 帧差智能跳帧 · 多轨精编</text>
     <!-- Badge -->
     <rect x="330" y="12" width="76" height="18" rx="4" fill="#1C2433" stroke="#A855F7" stroke-width="0.6"/>
     <circle cx="340" cy="21" r="2.5" fill="#C084FC">
@@ -251,13 +253,17 @@
     <tspan dx="8" fill="#252F44">·</tspan>
     <tspan dx="8" fill="#3178C6">TypeScript</tspan>
     <tspan dx="8" fill="#252F44">·</tspan>
+    <tspan dx="8" fill="#00ADD8">Go 1.25+</tspan>
+    <tspan dx="8" fill="#252F44">·</tspan>
+    <tspan dx="8" fill="#38BDF8">Wails v3</tspan>
+    <tspan dx="8" fill="#252F44">·</tspan>
+    <tspan dx="8" fill="#54C5F8">Flutter</tspan>
+    <tspan dx="8" fill="#252F44">·</tspan>
     <tspan dx="8" fill="#8B5CF6">Multi-Agent</tspan>
     <tspan dx="8" fill="#252F44">·</tspan>
     <tspan dx="8" fill="#00F5D4">FFmpeg</tspan>
     <tspan dx="8" fill="#252F44">·</tspan>
     <tspan dx="8" fill="#F5C842">Whisper</tspan>
-    <tspan dx="8" fill="#252F44">·</tspan>
-    <tspan dx="8" fill="#F05138">PaddleOCR</tspan>
     <tspan dx="8" fill="#252F44">·</tspan>
     <tspan dx="8" fill="#38BDF8">Docker</tspan>
     <animateTransform attributeName="transform" type="translate"

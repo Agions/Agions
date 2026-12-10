@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" role="img" aria-label="VidGlyph App Icon">
+  <title>VidGlyph</title>
+  <desc>VidGlyph · 字映 — Obsidian Optical Studio App Icon</desc>
+
+  <defs>
+    <!-- Deep OLED Obsidian Base -->
+    <radialGradient id="obsidianBase" cx="50%" cy="22%" r="78%">
+      <stop offset="0%" stop-color="#1E2538"/>
+      <stop offset="45%" stop-color="#101420"/>
+      <stop offset="85%" stop-color="#090B12"/>
+      <stop offset="100%" stop-color="#06080D"/>
+    </radialGradient>
+
+    <!-- Subtle Ambient Optical Bloom -->
+    <radialGradient id="centerBloom" cx="50%" cy="44%" r="44%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="48%" stop-color="#818CF8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#090B12" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Top Specular Glass Rim -->
+    <linearGradient id="rimSpecular" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="28%" stop-color="#7DD3FC" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <!-- Left Wing: Electric Sky Glass -->
+    <linearGradient id="wingLeft" x1="18%" y1="12%" x2="85%" y2="92%">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+
+    <!-- Left Wing Highlight Facet -->
+    <linearGradient id="wingLeftFacet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#BAE6FD" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Right Wing: Indigo to Emerald Optical Prism -->
+    <linearGradient id="wingRight" x1="82%" y1="12%" x2="18%" y2="92%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="52%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+
+    <!-- Right Wing Highlight Facet -->
+    <linearGradient id="wingRightFacet" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.48"/>
+      <stop offset="48%" stop-color="#A7F3D0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Central Aperture Diamond -->
+    <linearGradient id="lensCore" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <!-- Subtitle Optical Bars -->
+    <linearGradient id="subBarTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="subBarBottom" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+
+    <!-- Soft Drop Shadows & Optical Glows -->
+    <filter id="iconShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#000000" flood-opacity="0.52"/>
+    </filter>
+    <filter id="prismGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#0EA5E9" flood-opacity="0.34"/>
+    </filter>
+    <filter id="barGlow" x="-30%" y="-80%" width="160%" height="260%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- macOS HIG Continuous Squircle (864x864 centered on 1024x1024) -->
+    <clipPath id="macSquircle">
+      <rect x="80" y="80" width="864" height="864" rx="196" ry="196"/>
+    </clipPath>
+  </defs>
+
+  <!-- Squircle Container with Drop Shadow -->
+  <g filter="url(#iconShadow)">
+    <rect x="80" y="80" width="864" height="864" rx="196" ry="196" fill="url(#obsidianBase)"/>
+  </g>
+
+  <!-- Clipped Inner Artwork -->
+  <g clip-path="url(#macSquircle)">
+    <!-- Ambient Optical Glow -->
+    <rect x="80" y="80" width="864" height="864" fill="url(#centerBloom)"/>
+
+    <!-- Subtle Top Studio Glass Reflection Arc -->
+    <ellipse cx="512" cy="86" rx="420" ry="110" fill="#FFFFFF" opacity="0.045"/>
+
+    <!-- Minimal Optical Viewfinder Brackets (Subtle, Balanced) -->
+    <g stroke="#94A3B8" stroke-opacity="0.22" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M 192 248 L 192 192 L 248 192"/>
+      <path d="M 832 248 L 832 192 L 776 192"/>
+      <path d="M 192 776 L 192 832 L 248 832"/>
+      <path d="M 832 776 L 832 832 L 776 832"/>
+    </g>
+
+    <!-- Sculptural Optical V-Prism Emblem (Symmetric Apex at x=512) -->
+    <g filter="url(#prismGlow)">
+      <!-- Left Wing -->
+      <path
+        d="M 272 268 C 266 254 276 238 292 238 L 384 238 C 397 238 408 246 413 258 L 542 574 C 547 588 538 606 524 614 L 512 622 C 498 630 482 624 476 610 L 272 268 Z"
+        fill="url(#wingLeft)"
+      />
+      <!-- Left Wing Glass Bevel -->
+      <path
+        d="M 292 244 L 382 244 C 392 244 401 250 405 260 L 516 534 L 486 588 L 284 262 C 280 253 284 244 292 244 Z"
+        fill="url(#wingLeftFacet)"
+      />
+
+      <!-- Soft Interlock Shadow -->
+      <path
+        d="M 552 544 L 512 628 L 474 550 Z"
+        fill="#050811"
+        opacity="0.34"
+      />
+
+      <!-- Right Wing -->
+      <path
+        d="M 752 268 C 758 254 748 238 732 238 L 640 238 C 627 238 616 246 611 258 L 476 592 C 470 606 476 624 490 632 L 502 638 C 516 645 532 639 539 625 L 752 268 Z"
+        fill="url(#wingRight)"
+      />
+      <!-- Right Wing Glass Bevel -->
+      <path
+        d="M 732 244 L 642 244 C 632 244 623 250 619 260 L 506 544 L 538 594 L 740 262 C 744 253 740 244 732 244 Z"
+        fill="url(#wingRightFacet)"
+      />
+    </g>
+
+    <!-- Central Optical Lens Aperture Node -->
+    <g>
+      <circle cx="512" cy="330" r="34" fill="#38BDF8" opacity="0.22"/>
+      <polygon points="512,292 544,330 512,368 480,330" fill="url(#lensCore)"/>
+    </g>
+
+    <!-- Extracted Subtitle Optical Bars (Clean Glyph Motif) -->
+    <g filter="url(#barGlow)">
+      <rect x="312" y="716" width="400" height="32" rx="16" fill="url(#subBarTop)"/>
+      <rect x="382" y="772" width="260" height="24" rx="12" fill="url(#subBarBottom)" opacity="0.92"/>
+    </g>
+
+    <!-- Crisp Inner Specular Border -->
+    <rect
+      x="82"
+      y="82"
+      width="860"
+      height="860"
+      rx="194"
+      ry="194"
+      fill="none"
+      stroke="url(#rimSpecular)"
+      stroke-width="4"
+    />
+  </g>
+</svg>
