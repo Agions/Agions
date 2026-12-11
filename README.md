@@ -12,13 +12,6 @@
   <a href="mailto:agions.qq@gmail.com"><img src="https://img.shields.io/badge/Email-agions.qq%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Focus-Desktop%20%C2%B7%20Multi--Agent%20%C2%B7%20FFmpeg-3B82F6?style=flat-square" alt="Focus" />
 </p>
-
-<p align="center">
-  <a href="#-engineering-philosophy--stack">工程理念</a> &nbsp;·&nbsp;
-  <a href="#-flagship-open-source-matrix">旗舰矩阵</a> &nbsp;·&nbsp;
-  <a href="#-contribution-activity">活跃贡献</a> &nbsp;·&nbsp;
-  <a href="#-lets-connect">合作交流</a>
-</p>
 <!-- end:banner -->
 
 ---
