@@ -45,14 +45,14 @@
       <br/>
       <img src="https://img.shields.io/badge/%231_Flagship-AI_Film_Narration-F5C842?style=flat-square" alt="Flagship" />
       <br/><br/>
-      <a href="https://github.com/Agions/soli-lume">
-        <img src="assets/soli-lume-icon.png" width="56" height="56" alt="soli-lume" />
+      <a href="https://github.com/Agions/sielmi">
+        <img src="assets/sielmi-icon.png" width="56" height="56" alt="sielmi" />
       </a>
-      <h4><a href="https://github.com/Agions/soli-lume">soli-lume · 剧枢</a></h4>
+      <h4><a href="https://github.com/Agions/sielmi">sielmi · 剧枢</a></h4>
       <sub>电影级多智能体影视解说平台</sub>
       <br/><br/>
-      <a href="https://github.com/Agions/soli-lume/releases"><img src="https://img.shields.io/badge/v1.3.0-F5C842?style=flat-square&logo=git&logoColor=black" alt="Release" /></a>
-      <img src="https://img.shields.io/github/stars/Agions/soli-lume?style=flat-square&color=30D158" alt="Stars" />
+      <a href="https://github.com/Agions/sielmi/releases"><img src="https://img.shields.io/badge/v1.3.0-F5C842?style=flat-square&logo=git&logoColor=black" alt="Release" /></a>
+      <img src="https://img.shields.io/github/stars/Agions/sielmi?style=flat-square&color=30D158" alt="Stars" />
       <br/><br/>
       <p align="left">
         • <b>6 大智能体</b>编导群协同研磨<br/>
@@ -61,9 +61,9 @@
       </p>
       <code>Tauri 2</code> · <code>Rust</code> · <code>React 19</code>
       <br/><br/>
-      <a href="https://agions.github.io/soli-lume/"><b>📖 Docs</b></a> &nbsp;·&nbsp;
-      <a href="https://github.com/Agions/soli-lume"><b>📂 Repo</b></a> &nbsp;·&nbsp;
-      <a href="https://github.com/Agions/soli-lume/releases"><b>⬇ Release</b></a>
+      <a href="https://agions.github.io/sielmi/"><b>📖 Docs</b></a> &nbsp;·&nbsp;
+      <a href="https://github.com/Agions/sielmi"><b>📂 Repo</b></a> &nbsp;·&nbsp;
+      <a href="https://github.com/Agions/sielmi/releases"><b>⬇ Release</b></a>
       <br/><br/>
     </td>
     <td width="33.33%" align="center" valign="top">
@@ -123,7 +123,7 @@
 <summary><b>📊 查看三大项目架构与技术对比矩阵 (Architecture Matrix)</b></summary>
 <br/>
 
-| 维度 | soli-lume (剧枢) | luemi (映微) | VidGlyph (字映) |
+| 维度 | sielmi (剧枢) | luemi (映微) | VidGlyph (字映) |
 | :--- | :--- | :--- | :--- |
 | **核心定位** | 电影级智能解说与二创工作台 | 全平台原生 AI 动态漫剧工作台 | 视频硬字幕光学解析与多轨精编 |
 | **桌面框架** | Tauri 2.0 + React 19 | Flutter 3.29+ (Desktop & Mobile) | Wails v3 + Vue 3.5 |

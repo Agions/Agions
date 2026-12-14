@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" role="img" aria-label="Agions — Full-Stack Developer &amp; Audio-Video AI Architect">
   <title>Agions Profile Banner</title>
-  <desc>Professional developer profile banner for GitHub featuring soli-lume, luemi, and VidGlyph AI video toolchains</desc>
+  <desc>Professional developer profile banner for GitHub featuring sielmi, luemi, and VidGlyph AI video toolchains</desc>
   <defs>
     <!-- Background Gradient -->
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -182,15 +182,15 @@
   <rect x="432" y="24" width="1" height="148" rx="0.5" fill="#1C2433"/>
 
   <!-- ================= RIGHT FLAGSHIP SHOWCASE ================= -->
-  <!-- Card 1: soli-lume (Gold / Amber) -->
+  <!-- Card 1: sielmi (Gold / Amber) -->
   <g transform="translate(450, 26)">
     <rect width="418" height="42" rx="8" fill="#101522" stroke="#252f44" stroke-width="0.9"/>
     <!-- Glow border highlight -->
     <rect x="0" y="0" width="3" height="42" rx="1.5" fill="#F5C842"/>
     <rect x="14" y="11" width="20" height="20" rx="5" fill="#F5C842" opacity="0.16"/>
     <text x="24" y="25" text-anchor="middle" font-size="12">🎬</text>
-    <text x="44" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="13" font-weight="700" fill="#F5C842">soli-lume</text>
-    <text x="114" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="11" fill="#8B949E">剧枢 · 电影级解说创作平台</text>
+    <text x="44" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="13" font-weight="700" fill="#F5C842">sielmi</text>
+    <text x="94" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="11" fill="#8B949E">剧枢 · 电影级解说创作平台</text>
     <text x="44" y="35" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text','Inter',sans-serif" font-size="9" fill="#5A6578">6 大智能体编导群 · 5 轨毫秒级剪辑 · 剪映互通</text>
     <!-- Badge -->
     <rect x="330" y="12" width="76" height="18" rx="4" fill="#1C2433" stroke="#F5C842" stroke-width="0.6"/>
